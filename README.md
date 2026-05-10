@@ -2,7 +2,7 @@
 
 A full-stack team collaboration platform for managing projects and tasks with role-based access control. Teams can create projects, invite members with admin or member roles per project, assign tasks with priorities and due dates, and track progress across a unified dashboard.
 
-**Live URL:** _added after Railway deployment_
+**Live URL:** https://team-task-manager-web-production-d532.up.railway.app
 
 ## Tech Stack
 
